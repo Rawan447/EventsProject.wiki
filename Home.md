@@ -27,7 +27,7 @@ when user entered wrong data
 
 After logging in the correct way, a list of pictures of events posters will appear, the user scrolls through the arrows and then chooses the event he want
 
-![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/events.png)
+![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/event.png)
 
 After the user select the event ,Tickets window will appear and allow the user to choose the day of ,Date  ,and number of tickets, Also, total price .
 
