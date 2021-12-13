@@ -16,5 +16,4 @@ When the registration is completed in the correct way, the sign in page will app
 
 ![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/sign%20in.png)
 when something gets wrong in sin up
-
-![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/email.png)
+![email](https://user-images.githubusercontent.com/72216974/145875878-652da60f-0987-4b44-85f0-45a780b18fa8.png)
