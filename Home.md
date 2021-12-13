@@ -2,7 +2,7 @@ Welcome to the EventsProject wiki!
 
 Splash screen
  
-![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/splash%20screen.png)
+![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/splash1.png)
 
 Welcome to our project . This is the first interface of the program.
 
