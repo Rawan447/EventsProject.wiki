@@ -15,3 +15,6 @@ When the user clicks sign up, this interface will appear
 When the registration is completed in the correct way, the sign in page will appear
 
 ![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/sign%20in.png)
+when something gets wrong in sin up
+
+![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/email.png)
