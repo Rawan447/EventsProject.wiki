@@ -36,3 +36,5 @@ After the user select the event ,Tickets window will appear and allow the user t
 If the user clicks booking confirmation this window will appear  
 
 ![](https://github.com/Rawan447/EventsProject/blob/master/wiki_images/bookconfirmation.png)
+Adminpage
+![Screen Shot 2021-12-13 at 11 22 17 PM](https://user-images.githubusercontent.com/72216974/145883052-3402ff55-5044-47b6-8f15-0215a230371a.png)
