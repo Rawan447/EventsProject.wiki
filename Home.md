@@ -39,4 +39,4 @@ If the user clicks booking confirmation this window will appear
 
 Admin page
 
-
+![Screen Shot 2021-12-15 at 10 51 32 AM](https://user-images.githubusercontent.com/72216974/146145697-30e0ab17-55b1-440d-8b68-ca098495adb6.png)
